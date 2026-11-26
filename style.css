@@ -1,0 +1,1098 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #040c24;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+.text-blue {
+    color: #1e88ff;
+    text-shadow: 0 0 15px rgba(30, 136, 255, 0.5);
+}
+
+/* =========================
+   HERO & BACKGROUND LANDING
+========================= */
+
+.landing-hero-wrapper {
+    background-image: 
+        linear-gradient(90deg, rgba(4, 12, 36, 0.94) 0%, rgba(4, 12, 36, 0.78) 45%, rgba(4, 12, 36, 0.35) 100%),
+        linear-gradient(180deg, rgba(4, 12, 36, 0.4) 0%, rgba(4, 12, 36, 0) 65%, #040c24 100%),
+        url("uploads/halaman_awal.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 92vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 6%;
+    background: rgba(4, 12, 36, 0.55);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(30, 136, 255, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 8px;
+    background: rgba(13, 27, 62, 0.65);
+    padding: 6px;
+    border-radius: 50px;
+    border: 1px solid rgba(30, 136, 255, 0.25);
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #cbd5e1;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    background: linear-gradient(90deg, #1e88ff, #0052cc);
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(30, 136, 255, 0.5);
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-login-outline {
+    text-decoration: none;
+    color: #ffffff;
+    border: 1px solid rgba(30, 136, 255, 0.7);
+    background: rgba(13, 27, 62, 0.5);
+    padding: 9px 22px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-login-outline:hover {
+    background: rgba(30, 136, 255, 0.2);
+    box-shadow: 0 0 14px rgba(30, 136, 255, 0.4);
+}
+
+.btn-register-glow {
+    text-decoration: none;
+    background: linear-gradient(90deg, #1e88ff, #0052cc);
+    color: #ffffff;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(30, 136, 255, 0.45);
+    transition: 0.3s;
+}
+
+.btn-register-glow:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(30, 136, 255, 0.7);
+}
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 6% 70px 6%;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 580px;
+}
+
+.hero-pill {
+    display: inline-block;
+    background: rgba(30, 136, 255, 0.16);
+    border: 1px solid rgba(30, 136, 255, 0.55);
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 18px;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #cbd5e1;
+    margin-bottom: 32px;
+}
+
+.hero-cta-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.btn-booking {
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(90deg, #1e88ff, #0052cc);
+    color: #ffffff;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    box-shadow: 0 6px 22px rgba(30, 136, 255, 0.5);
+    transition: 0.3s;
+}
+
+.btn-booking:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(30, 136, 255, 0.75);
+}
+
+.btn-secondary-hero {
+    display: inline-block;
+    text-decoration: none;
+    background: rgba(13, 27, 62, 0.75);
+    border: 1px solid rgba(30, 136, 255, 0.35);
+    color: #e2e8f0;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-secondary-hero:hover {
+    border-color: #1e88ff;
+    color: #ffffff;
+}
+
+.hero-img img {
+    max-width: 380px;
+    width: 100%;
+    filter: drop-shadow(0 15px 35px rgba(30, 136, 255, 0.35));
+    animation: floatConsole 4s ease-in-out infinite;
+}
+
+@keyframes floatConsole {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+/* =========================
+   SECTION DAFTAR PS
+========================= */
+
+.ps-list {
+    padding: 70px 6%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #94a3b8;
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+.title-line {
+    width: 50px;
+    height: 4px;
+    background: #1e88ff;
+    margin: 0 auto;
+    border-radius: 4px;
+    box-shadow: 0 0 12px #1e88ff;
+}
+
+.ps-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 24px;
+}
+
+.ps-card {
+    background: rgba(13, 27, 62, 0.65);
+    border: 1px solid rgba(30, 136, 255, 0.28);
+    border-radius: 18px;
+    padding: 26px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.ps-card:hover {
+    transform: translateY(-6px);
+    border-color: #1e88ff;
+    box-shadow: 0 12px 30px rgba(30, 136, 255, 0.22);
+}
+
+.ps-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.console-tag {
+    background: rgba(30, 136, 255, 0.2);
+    border: 1px solid rgba(30, 136, 255, 0.5);
+    color: #38bdf8;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.status-pill {
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status-ready {
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid rgba(16, 185, 129, 0.6);
+    color: #34d399;
+}
+
+.status-busy {
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid rgba(239, 68, 68, 0.6);
+    color: #f87171;
+}
+
+.ps-card h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.ps-type {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+.ps-price {
+    font-size: 22px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 22px;
+    margin-top: auto;
+}
+
+.ps-price span {
+    font-size: 13px;
+    font-weight: 500;
+    color: #94a3b8;
+}
+
+.btn-card-booking {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(90deg, #1e88ff, #0052cc);
+    color: #ffffff;
+    padding: 12px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-card-booking:hover {
+    box-shadow: 0 5px 18px rgba(30, 136, 255, 0.6);
+}
+
+.btn-card-disabled {
+    display: block;
+    text-align: center;
+    background: rgba(148, 163, 184, 0.12);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    color: #64748b;
+    padding: 12px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: not-allowed;
+}
+
+/* =========================
+   CARA BOOKING
+========================= */
+
+.steps-section {
+    padding: 60px 6% 80px 6%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.step-card {
+    background: rgba(13, 27, 62, 0.55);
+    border: 1px solid rgba(30, 136, 255, 0.22);
+    border-radius: 18px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    border-color: #1e88ff;
+    transform: translateY(-4px);
+}
+
+.step-number {
+    font-size: 28px;
+    font-weight: 900;
+    color: #1e88ff;
+    text-shadow: 0 0 14px rgba(30, 136, 255, 0.5);
+    margin-bottom: 14px;
+}
+
+.step-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #94a3b8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.landing-footer {
+    border-top: 1px solid rgba(30, 136, 255, 0.2);
+    background: rgba(3, 8, 24, 0.9);
+    padding: 40px 6% 24px 6%;
+    text-align: center;
+}
+
+.footer-content p {
+    color: #94a3b8;
+    font-size: 14px;
+    max-width: 500px;
+    margin: 12px auto 28px auto;
+}
+
+.footer-bottom {
+    font-size: 13px;
+    color: #64748b;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    padding-top: 20px;
+}
+
+/* =========================
+   RESPONSIF LAYAR KECIL
+========================= */
+
+@media (max-width: 900px) {
+    .nav-menu {
+        display: none;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 30px;
+    }
+    .hero-text h1 {
+        font-size: 38px;
+    }
+    .hero-cta-group {
+        justify-content: center;
+    }
+    .hero-img img {
+        max-width: 280px;
+    }
+}
+
+/* =========================
+   HALAMAN LOGIN & REGISTER (AUTH)
+========================= */
+
+body.auth-page {
+    background-image: 
+        linear-gradient(135deg, rgba(4, 12, 36, 0.92) 0%, rgba(4, 12, 36, 0.78) 50%, rgba(4, 12, 36, 0.92) 100%),
+        url("uploads/halaman_awal.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 440px;
+}
+
+.auth-back-link {
+    display: inline-block;
+    text-decoration: none;
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    transition: 0.3s;
+}
+
+.auth-back-link:hover {
+    color: #38bdf8;
+    transform: translateX(-3px);
+}
+
+.auth-card {
+    background: rgba(13, 27, 62, 0.76);
+    border: 1px solid rgba(30, 136, 255, 0.35);
+    border-radius: 22px;
+    padding: 38px 34px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 15px 40px rgba(4, 12, 36, 0.75);
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.auth-header .logo {
+    margin-bottom: 14px;
+    font-size: 26px;
+}
+
+.auth-header h1 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.auth-header p {
+    font-size: 14px;
+    color: #94a3b8;
+    line-height: 1.5;
+}
+
+.auth-alert-error {
+    background: rgba(239, 68, 68, 0.16);
+    border: 1px solid rgba(239, 68, 68, 0.65);
+    color: #fca5a5;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.auth-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.auth-input-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #cbd5e1;
+}
+
+.auth-input-group input {
+    width: 100%;
+    background: rgba(4, 12, 36, 0.75);
+    border: 1px solid rgba(30, 136, 255, 0.3);
+    border-radius: 12px;
+    padding: 13px 16px;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.auth-input-group input::placeholder {
+    color: #64748b;
+}
+
+.auth-input-group input:focus {
+    border-color: #1e88ff;
+    box-shadow: 0 0 14px rgba(30, 136, 255, 0.4);
+    background: rgba(4, 12, 36, 0.92);
+}
+
+.btn-auth-submit {
+    margin-top: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, #1e88ff, #0052cc);
+    border: none;
+    color: #ffffff;
+    padding: 14px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(30, 136, 255, 0.45);
+    transition: 0.3s;
+}
+
+.btn-auth-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 26px rgba(30, 136, 255, 0.75);
+}
+
+.auth-footer-text {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+.auth-footer-text a {
+    color: #38bdf8;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.auth-footer-text a:hover {
+    text-decoration: underline;
+    color: #1e88ff;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 30px 22px;
+    }
+}
+
+/* =========================
+   SISTEM ANIMASI FULL HALAMAN AWAL
+========================= */
+
+/* Navbar turun halus saat halaman dibuka */
+.anim-slide-down {
+    animation: slideDownNav 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes slideDownNav {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Kondisi Awal Sebelum Muncul (Geser Kiri, Kanan, dan Bawah) */
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-55px);
+    transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--delay, 0s);
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(55px);
+    transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--delay, 0s);
+}
+
+.reveal-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--delay, 0s);
+}
+
+/* Kondisi Aktif Saat Terlihat di Layar */
+.reveal-left.is-visible,
+.reveal-right.is-visible,
+.reveal-up.is-visible {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* Garis biru di bawah judul ikut memanjang saat muncul */
+.section-title .title-line {
+    width: 0;
+    transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.25s;
+}
+
+.section-title.is-visible .title-line {
+    width: 60px;
+}
+
+/* Kursor berkedip di samping teks ketik */
+.typing-cursor {
+    color: #38bdf8;
+    font-weight: 400;
+    margin-left: 3px;
+    animation: blinkCursor 0.8s infinite;
+}
+
+@keyframes blinkCursor {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* Cahaya biru neon berdenyut halus */
+.neon-pulse {
+    animation: pulseGlow 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes pulseGlow {
+    from {
+        text-shadow: 0 0 10px rgba(30, 136, 255, 0.45);
+    }
+    to {
+        text-shadow: 0 0 24px rgba(56, 189, 248, 0.95), 0 0 40px rgba(30, 136, 255, 0.6);
+    }
+}
+
+/* Efek kilauan cahaya saat kartu PS & Cara Booking di-hover */
+.ps-card,
+.step-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.ps-card::before,
+.step-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.14), transparent);
+    transform: skewX(-25deg);
+    transition: left 0.65s ease;
+    pointer-events: none;
+}
+
+.ps-card:hover::before,
+.step-card:hover::before {
+    left: 140%;
+}
+
+/* =========================================
+   SMOOTH SCROLL & OFFSET NAVBAR
+   ========================================= */
+html {
+    scroll-behavior: smooth;
+}
+
+#daftar-ps,
+#cara-booking,
+#tentang {
+    scroll-margin-top: 85px;
+}
+
+/* =========================================
+   SECTION TENTANG & FOOTER BERANDA
+   ========================================= */
+.about-section,
+.main-footer {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+}
+
+.about-section {
+    position: relative;
+    padding: 90px 7% 100px;
+    background: radial-gradient(circle at bottom center, #0a1f5c 0%, #040c24 72%);
+    border-top: 1px solid rgba(56, 189, 248, 0.16);
+}
+
+.about-container {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.about-header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 56px;
+}
+
+.about-line {
+    width: 48px;
+    height: 4px;
+    background-color: #1e88ff;
+    border-radius: 4px;
+    margin: 0 auto 16px;
+    box-shadow: 0 0 14px #1e88ff;
+}
+
+.about-header h2 {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+/* 1. Animasi Per-Kata Muncul dari Blur ke Tajam */
+.about-header h2.word-reveal span {
+    display: inline-block;
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(22px) scale(0.95);
+    transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                filter 0.65s ease;
+    margin-right: 6px;
+}
+
+.about-header.is-visible h2.word-reveal span:nth-child(1) { transition-delay: 0.05s; }
+.about-header.is-visible h2.word-reveal span:nth-child(2) { transition-delay: 0.18s; }
+.about-header.is-visible h2.word-reveal span:nth-child(3) { transition-delay: 0.32s; }
+
+.about-header.is-visible h2.word-reveal span {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0) scale(1);
+}
+
+/* 2. Kilauan Cahaya Mengalir pada "PlayZone Rental" */
+.shimmer-text {
+    background: linear-gradient(
+        110deg,
+        #1e88ff 20%,
+        #7dd3fc 45%,
+        #ffffff 50%,
+        #7dd3fc 55%,
+        #1e88ff 80%
+    );
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: textShimmer 3.5s linear infinite;
+}
+
+@keyframes textShimmer {
+    0% { background-position: 200% center; }
+    100% { background-position: -200% center; }
+}
+
+/* 3. Paragraf Deskripsi Masuk dari Efek Blur */
+.about-header p {
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.about-header p.blur-reveal {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translateY(18px);
+    transition: opacity 0.8s ease, transform 0.8s ease, filter 0.8s ease;
+    transition-delay: 0.42s;
+}
+
+.about-header.is-visible p.blur-reveal {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+}
+
+/* 4. Grid & Kartu Keunggulan */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.about-card {
+    position: relative;
+    overflow: hidden;
+    background: rgba(13, 27, 62, 0.72);
+    border: 1px solid rgba(30, 136, 255, 0.28);
+    border-radius: 18px;
+    padding: 30px 24px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.4s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+    transition-delay: var(--delay, 0s);
+}
+
+.about-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.about-card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(30, 136, 255, 0.24);
+    transition-delay: 0s;
+}
+
+/* Kilauan cahaya menyapu saat kartu di-hover */
+.about-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.16), transparent);
+    transform: skewX(-25deg);
+    transition: left 0.6s ease;
+    pointer-events: none;
+}
+
+.about-card:hover::before {
+    left: 140%;
+}
+
+.about-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    background: rgba(30, 136, 255, 0.16);
+    border: 1px solid rgba(56, 189, 248, 0.38);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    box-shadow: 0 0 15px rgba(30, 136, 255, 0.18);
+}
+
+.about-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    font-size: 14px;
+    color: #94a3b8;
+    line-height: 1.65;
+}
+
+/* 5. Info Bar Jam Buka, Lokasi, & Kontak */
+.about-info-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    background: rgba(10, 22, 54, 0.85);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 18px;
+    padding: 24px 32px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--delay, 0s);
+}
+
+.about-info-bar.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.info-item span {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 6px;
+}
+
+.info-item strong {
+    font-size: 15px;
+    font-weight: 700;
+    color: #38bdf8;
+    font-variant-numeric: tabular-nums;
+}
+
+/* 6. Footer */
+.main-footer {
+    text-align: center;
+    padding: 26px 20px;
+    background-color: #03081a;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    color: #64748b;
+    font-size: 14px;
+}
+
+.main-footer strong {
+    color: #cbd5e1;
+}
+
+/* =========================================
+   EFEK TULISAN JUDUL SECTION (DAFTAR PS & CARA BOOKING)
+   ========================================= */
+.section-title h2.word-reveal span {
+    display: inline-block;
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(22px) scale(0.95);
+    transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                filter 0.65s ease;
+    margin-right: 6px;
+}
+
+.section-title.is-visible h2.word-reveal span:nth-child(1) { transition-delay: 0.05s; }
+.section-title.is-visible h2.word-reveal span:nth-child(2) { transition-delay: 0.18s; }
+.section-title.is-visible h2.word-reveal span:nth-child(3) { transition-delay: 0.32s; }
+
+.section-title.is-visible h2.word-reveal span {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0) scale(1);
+}
+
+.section-title p.blur-reveal {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translateY(16px);
+    transition: opacity 0.8s ease, transform 0.8s ease, filter 0.8s ease;
+    transition-delay: 0.38s;
+}
+
+.section-title.is-visible p.blur-reveal {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+}
+
+/* =========================================
+   LOGO ICON & NAVBAR MENU ICONS (LANDING)
+   ========================================= */
+.navbar .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.logo-icon-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, rgba(14, 165, 233, 0.25), rgba(37, 99, 235, 0.35));
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    color: #38bdf8;
+    box-shadow: 0 0 18px rgba(14, 165, 233, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    flex-shrink: 0;
+}
+
+.navbar .logo:hover .logo-icon-box {
+    transform: rotate(-6deg) scale(1.06);
+    box-shadow: 0 0 24px rgba(56, 189, 248, 0.65);
+}
+
+.nav-menu a,
+.nav-buttons a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-svg {
+    flex-shrink: 0;
+    opacity: 0.85;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.nav-menu a:hover .nav-svg,
+.nav-menu a.active .nav-svg,
+.nav-buttons a:hover .nav-svg {
+    opacity: 1;
+    transform: translateY(-1px);
+}
